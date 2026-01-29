@@ -1,0 +1,39 @@
+research_task:
+  description: >
+    Research the topic "{topic}" using ONLY ONE relevant source.
+    Collect core background, key developments,
+    and essential technical insights from the source.
+  expected_output: >
+    Concise research notes organized under:
+    - Background
+    - Key Developments
+    - Technical Insights
+  agent: research_agent
+
+
+summarization_task:
+  description: >
+    Convert the research notes into a compact
+    academic structure suitable for a short paper.
+  expected_output: >
+    A brief academic draft with:
+    - Introduction
+    - Developments and Trends
+    - Architectural Insights
+  agent: summarizer_agent
+
+
+reporting_task:
+  description: >
+    Generate a concise research-paper-style document
+    on "{topic}" using academic tone and structure.
+  expected_output: >
+    A short research paper including:
+    - Title
+    - Abstract
+    - Keywords
+    - Numbered sections
+    - Conclusion
+    - References
+    Keep total length under 450 words.
+  agent: reporter_agent
